@@ -1,0 +1,80 @@
+ /* /* #box{
+    height:200px;
+    width:200px;
+    background-color: blue;
+}
+button{
+    background-color: brown;
+}  */
+html,body{
+  height:100%;
+}
+ body{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color:#faf7f7;
+    display:flex;
+    gap:40px; 
+ }
+   /* display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    flex-direction: column;
+    text-align: center;
+    flex-direction: column; */
+ /* button{
+    background-color: rgb(172, 200, 210);
+    padding:10px 20px;
+    border-radius: 5px;
+} */
+/* img{
+    height:200px;
+    width:200px;
+    object-fit: cover;
+}
+button:active{
+    scale: 0.95;
+}  */
+/* h2{
+    font-size: 20px;;
+}
+.card{
+    background-color: white;
+    padding:20px 40px;
+    border-radius: 20px;
+}
+.card img{
+height:100px;
+width:100px;
+border-radius: 50%;
+}
+ h5{
+    color:red;
+ }
+button{
+    padding:15px 25px;
+    font-size: 20px;
+background-color:lightseagreen;
+font-weight: 600;
+border:none;
+border-radius: 5px;
+}
+button:active{
+    scale:0.95;
+} */
+/* #hero{
+background-color: blue;
+font-size: 60px;
+}
+#heroine{
+    background-color: yellow;
+    font-size: 50px;
+} */
+ #box1{
+    background-color: blue;
+    height:200px;
+    width:200px;
+ }
+
